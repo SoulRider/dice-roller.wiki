@@ -14,6 +14,8 @@ Choose the number of sides on the die, choose the number of rolls to make and aw
 
 ![Screenshot 3](http://i65.tinypic.com/23wqw43.png)
 
+Executable file available on DropBox - [https://www.dropbox.com/s/ruofutu3sqrlx6z/DiceRollerApp.zip](https://www.dropbox.com/s/ruofutu3sqrlx6z/DiceRollerApp.zip?)
+
 **Released under the MIT License.**
 
 Copyright (c) 2018 SoulRider
